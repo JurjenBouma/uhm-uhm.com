@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test Landing Page</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, sans-serif; color: #1c1c28; background: #fafafa; line-height: 1.5; }
+  nav, section, footer { max-width: 960px; margin: 0 auto; padding: 24px 16px; }
+  nav { display: flex; justify-content: space-between; align-items: center; }
+  .hero { text-align: center; padding-top: 72px; padding-bottom: 72px; }
+  h1 { font-size: clamp(2rem, 6vw, 3.5rem); line-height: 1.1; margin-bottom: 16px; }
+  .hero p { color: #555; margin-bottom: 28px; }
+  .btn { display: inline-block; background: #4f46e5; color: #fff; border: 0; border-radius: 8px; padding: 12px 24px; font-size: 1rem; cursor: pointer; text-decoration: none; }
+  .features { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .card { background: #fff; border: 1px solid #e5e5ee; border-radius: 12px; padding: 24px; }
+  footer { text-align: center; color: #888; font-size: .875rem; }
+</style>
+</head>
+<body>
+  <nav>
+    <strong>TestCo</strong>
+    <a href="#features">Features</a>
+  </nav>
+
+  <section class="hero">
+    <h1>Your headline goes here</h1>
+    <p>A short sentence explaining what this product does and who it's for.</p>
+    <button class="btn" id="cta">Get started</button>
+    <p id="msg" role="status" style="margin-top:16px"></p>
+  </section>
+
+  <section class="features" id="features">
+    <div class="card"><h3>Fast</h3><p>One file, no dependencies.</p></div>
+    <div class="card"><h3>Responsive</h3><p>Adapts to phones and desktops.</p></div>
+    <div class="card"><h3>Simple</h3><p>Easy to edit and extend.</p></div>
+  </section>
+
+  <footer>© 2026 TestCo. Placeholder page.</footer>
+
+  <script>
+    document.getElementById('cta').addEventListener('click', () => {
+      document.getElementById('msg').textContent = 'The button works!';
+    });
+  </script>
+</body>
+</html>
